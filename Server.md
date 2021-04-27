@@ -3,10 +3,10 @@ The client will attempt to connect to a series of DNS servers in sequence. These
 
 For our scenario it will try the IPs and authoritative domain names below. The server must be the authoritative NS for one these domains or have one of these IPs for the attack to run successfully (or the handler must be modified) 
  - server=10.10.10.1 
- - domain=evilbotnet.com 
+ - domain=590J.com 
  - server=192.168.0.1 
  - server=10.0.1.4
- - domain=pwnme.com
+ - domain=590J.net
 
 ## Installation 
 (From dnscat2 project, https://github.com/iagox86/dnscat2)
